@@ -110,6 +110,9 @@ Page 3
 ## OUTPUT:
 <img width="1920" height="1080" alt="e604b807c58a2cbcd02f10f4028080fcf11451e6064284337842fb9faf210171 0" src="https://github.com/user-attachments/assets/adb4f38a-4bbd-4811-a712-532c6fd12680" />
 
+<img width="1920" height="1080" alt="b233deded84a6215cf0a6baa093bd3ea33e45c553267acb7cc9d67dc6a731d7b 0" src="https://github.com/user-attachments/assets/fbcbe5e7-b083-4121-b31f-6956fba1dc98" />
+
+<img width="1920" height="1080" alt="009051f60ea4590f63f1599fe0b8a6a8909a2c3671fd7513968e315304246bb0 0" src="https://github.com/user-attachments/assets/4b7f667e-287c-4c90-bbdf-614784df8652" />
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
