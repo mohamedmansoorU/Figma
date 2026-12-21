@@ -34,8 +34,79 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```Page 1
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone" ><img class="images" src="img/images-1.png" />
+<div class="frame" ><img class="sec-logo" src="img/sec-logo-01-1.png" />
+<p class="SPORTS-DAY-play" ><span class="text-wrapper" ><br/><br/></span>
+<span class="span" >SPORTS&nbsp;&nbsp;DAY<br/></span>
+<span class="text-wrapper-2" >Play&nbsp;&nbsp; .&nbsp;&nbsp;Compete&nbsp;&nbsp;.&nbsp;&nbsp;Win</span></p></div>
+<div class="SPORTS-DAY-play-wrapper" ><p class="div" ><span class="text-wrapper-3" >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br/></span>
+<span class="span" >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SPORTS DAY</span>
+<span class="text-wrapper-3" > <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Play&nbsp;&nbsp;&nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;Compete&nbsp;&nbsp;&nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;Win</span></p></div>
+<div class="register-now-wrapper" ><div class="register-now" >Register Now&nbsp;&nbsp;➜</div></div>
+<div class="july-wrapper" ><p class="july" ><span class="text-wrapper-3" >🗓️ </span>
+<span class="text-wrapper-4" >July 4,2027</span></p></div></div>
+</body>
+</html>
+Page 2
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone" ><img class="img" src="img/d5c8c9f4564cb5f19685f962fcffd0fa-1.png" />
+<div class="text-wrapper" >► Volley Ball</div>
+<div class="div" >► Hand Ball</div>
+<div class="text-wrapper-2" >► Football</div>
+<div class="text-wrapper-3" >► Kabaddi</div>
+<div class="text-wrapper-4" >► Basket Ball</div>
+<div class="carrom" > ► Carrom</div>
+<div class="frame" ><img class="sec-logo" src="img/sec-logo-01-1.png" /></div>
+<div class="SPORTS-DAY-EVENTS-wrapper" ><div class="SPORTS-DAY-EVENTS" >SPORTS&nbsp;&nbsp; DAY&nbsp;&nbsp; EVENTS</div></div>
+<div class="text-wrapper-5" >► Cricket</div>
+<div class="text-wrapper-6" >► Chess</div></div>
+</body>
+</html>
+Page 3
+<html>
 
+<head>
 
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+<meta charset="utf-8" />
+
+<link rel="stylesheet" href="globals.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="iphone" ><img class="sporty-one-first" src="img/sporty-one-firs
+
+<img class="sec-logo" src="img/sec-logo-01-1.png" />
+
+<div class="frame" ><div class="text-wrapper" >THANK</div></div>
+
+<div class="div-wrapper"><div class="div" >YOU</div></div></div>
+
+</body>
+
+</html>
+```
 ## OUTPUT:
 
 
